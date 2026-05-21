@@ -1,0 +1,9 @@
+weaviate-client
+sentence-transformers
+torch
+langchain-core
+langchain-huggingface
+langchain-community
+langchain-classic
+huggingface-hub
+jupyter
